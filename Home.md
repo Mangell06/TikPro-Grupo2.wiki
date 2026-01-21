@@ -29,7 +29,25 @@ La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensa
 ## 🚀 Instalacion
 
 <p>Clona el repositorio y entra en la carpeta del proyecto:</p> 
+
 <pre><code>git clone https://github.com/Mangell06/TikPro-Grupo2.git cd TikPro-Grupo2 </code></pre> 
+
 <p>Instala todas las dependencias con Composer:</p> 
+
 <pre><code>composer update </code></pre> 
-<p>Crea la base de datos y las tablas ejecutando el script SQL:</p> <pre><code>mysql -u TU_USUARIO -p < config/bbdd-creation.sql </code></pre> <p>Configura las credenciales de conexión en <code>includes/database.php</code>:</p> <pre><code>$host = 'localhost'; $db = 'simbiodb'; $user = 'TU_USUARIO'; $pass = 'TU_PASSWORD'; $charset = 'utf8mb4'; </code></pre> <p>Asegúrate de que las carpetas de subida y logs tengan permisos de escritura:</p> <pre><code>mkdir -p uploads/videos preuploads logs chmod -R 775 uploads videos preuploads logs </code></pre> <p>Accede al proyecto desde tu navegador:</p> <pre><code>http://localhost/TikPro-Grupo2/ </code></pre> <p><strong>Nota:</strong> Para usar la compresión de videos con PHP-FFMpeg necesitas instalar los binarios de FFmpeg y FFProbe y configurarlos en <code>cron.php</code>. Sin ellos, la compresión no funcionará.</p>
+
+<p>Crea la base de datos y las tablas ejecutando el script SQL:</p> 
+
+<pre><code>mysql -u TU_USUARIO -p < config/bbdd-creation.sql </code></pre> 
+
+<p>Configura las credenciales de conexión en <code>includes/database.php</code>:</p> 
+
+<pre><code>$host = 'localhost'; $db = 'simbiodb'; $user = 'TU_USUARIO'; $pass = 'TU_PASSWORD'; $charset = 'utf8mb4'; </code></pre> 
+
+<p>Asegúrate de que las carpetas de subida y logs tengan permisos de escritura:</p> 
+
+<pre><code>mkdir -p uploads/videos preuploads logs chmod -R 775 uploads videos preuploads logs </code></pre> 
+
+<p>Accede al proyecto desde tu navegador:</p> <pre><code>http://localhost/TikPro-Grupo2/ </code></pre> 
+
+<p><strong>Nota:</strong> Para usar la compresión de videos con PHP-FFMpeg necesitas instalar los binarios de FFmpeg y FFProbe y configurarlos en <code>cron.php</code>. Sin ellos, la compresión no funcionará.</p>
