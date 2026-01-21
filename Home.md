@@ -50,4 +50,4 @@ La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensa
 
 <p>Accede al proyecto desde tu navegador:</p> <pre><code>http://localhost/TikPro-Grupo2/ </code></pre> 
 
-<p><strong>Nota:</strong> Para usar la compresión de videos con PHP-FFMpeg necesitas instalar los binarios de FFmpeg y FFProbe y configurarlos en <code>cron.php</code>. Sin ellos, la compresión no funcionará.</p>
+<p><strong>Nota:</strong> Para usar la compresión de videos con PHP-FFMpeg necesitas instalar los binarios de FFmpeg y FFProbe. Sin ellos, la compresión no funcionará.</p>
