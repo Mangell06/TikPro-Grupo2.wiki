@@ -24,4 +24,4 @@ La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensa
 
 ## 🚀 DIAGRAMA BD
 
-<img width="1189" height="771" alt="BBDD_Diagrame" src="https://github.com/user-attachments/assets/216ed3fc-d723-4912-b9dd-5c56c5f86fca" />
+<img width="1189" height="771" alt="BBDD_Diagrame" src="https://github.com/Mangell06/TikPro-Grupo2/blob/dev/digrama_db.png" />
