@@ -34,7 +34,7 @@ La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensa
 
 <p>Instala todas las dependencias con Composer:</p> 
 
-<pre><code>composer update </code></pre> 
+<pre><code>composer install</code></pre> 
 
 <p>Crea la base de datos y las tablas ejecutando el script SQL:</p> 
 
