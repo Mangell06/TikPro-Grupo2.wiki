@@ -8,6 +8,9 @@ Los usuarios pueden explorar proyectos, mostrar interés y hacer match para empe
 El objetivo es **facilitar la creación de equipos** y conectar personas con intereses similares, sin procesos largos ni complicados.  
 La plataforma apuesta por una experiencia **intuitiva, visual y directa**, pensada para centrarse en lo importante: crear proyectos juntos.
 
+LINK VIDEO YOUTUBE:
+https://youtu.be/spcjqmqcYH4
+
 <html><head></head><body><h2>1. Look &amp; Feel</h2><h3> 🎨 Paleta de colores
 
 | Color              | Código HEX | Uso en la aplicación |
